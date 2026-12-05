@@ -249,6 +249,19 @@ The service was configured to execute **`svchosl.exe`**, establishing persistenc
 5. **6:38:39–6:38:50 PM** — Payload downloads
 6. **6:39:00 PM** — Persistence established
 
+MITRE ATT&CK Mapping
+
+| Observed Behavior | Technique | ID |
+|---|---|---|
+| Suspected brute-force activity | Brute Force | T1110 |
+| Unauthorized administrator access | Valid Accounts | T1078 |
+| Command Prompt execution | Windows Command Shell | T1059.003 |
+| PowerShell execution | PowerShell | T1059.001 |
+| Attempted Defender tampering | Impair Defenses | T1562.001 |
+| Payload download activity | Ingress Tool Transfer | T1105 |
+| Startup folder persistence | Registry Run Keys / Startup Folder | T1547.001 |
+| Windows service persistence | Windows Service | T1543.003 |
+
 ---
 
 # Part 3 — Incident Response
