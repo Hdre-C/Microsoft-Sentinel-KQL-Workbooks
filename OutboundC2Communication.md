@@ -192,4 +192,22 @@ This links the outbound network activity to the **payload download activity iden
 
 ## Part 5 — Incident Response
 
-........
+### Containment
+
+- Isolate `win-server-2026.corp.com`.
+- Block outbound traffic to `77.110.114.53`.
+- Block inbound traffic from `112.133.200.242`.
+- Reset compromised administrator credentials.
+- Preserve investigation evidence.
+
+### Eradication
+
+- Remove `MicrosoftPrt.exe` from the Startup folder if confirmed malicious.
+- Remove the unauthorized `WMServices` service and associated `svchosl.exe` if confirmed malicious.
+- Remove unauthorized Defender exclusions and verify real-time protection.
+
+### Recovery
+
+- Restore the endpoint to a trusted state.
+- Verify persistence mechanisms have been removed.
+- Monitor for recurring connections to `77.110.114.53`.
